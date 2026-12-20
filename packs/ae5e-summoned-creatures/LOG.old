@@ -1,3 +1,7 @@
-2026/11/14-13:39:46.751 a048 Recovering log #382
-2026/11/14-13:39:46.754 a048 Delete type=0 #382
-2026/11/14-13:39:46.754 a048 Delete type=3 #381
+2026/12/17-21:20:15.797 3eb4 Recovering log #506
+2026/12/17-21:20:15.799 3eb4 Delete type=0 #506
+2026/12/17-21:20:15.799 3eb4 Delete type=3 #504
+2026/12/18-19:02:25.837 8d70 Level-0 table #511: started
+2026/12/18-19:02:25.837 8d70 Level-0 table #511: 0 bytes OK
+2026/12/18-19:02:25.838 8d70 Delete type=0 #509
+2026/12/18-19:02:25.838 8d70 Manual compaction at level-0 from '!actors!phbelsFumingFeyS' @ 72057594037927935 : 1 .. '!actors.items.effects!phbelsMirthfulFe.phbaoiFeyStep000.EiXyxkdcQN9Ui6pd' @ 0 : 0; will stop at (end)
